@@ -23,4 +23,8 @@ dist-ssr
 *.sw?
 
 # Environment variables
-config.bat
+
+# environment files
+.env
+.env.*
+!.env.example
